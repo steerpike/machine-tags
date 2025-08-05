@@ -1,0 +1,10 @@
+{
+	"id": "machine-tags",
+	"name": "Machine Tags",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "Implements Flickr-style machine tags for structured metadata using namespace:predicate=value syntax.",
+	"author": "Steerpike",
+	"authorUrl": "https://github.com/steerpike",
+	"isDesktopOnly": false
+}

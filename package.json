@@ -1,0 +1,35 @@
+{
+	"name": "machine-tags",
+	"version": "1.0.0",
+	"description": "Implements Flickr-style machine tags for structured metadata using namespace:predicate=value syntax.",
+	"main": "main.js",
+	"scripts": {
+		"dev": "node esbuild.config.mjs",
+		"build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production",
+		"version": "node version-bump.mjs && git add manifest.json versions.json",
+		"release": "npm run build && npm version patch && git push && git push --tags",
+		"test": "node run-tests.js",
+		"test:generate": "node generate-test-suite.js"
+	},
+	"keywords": [
+		"obsidian",
+		"plugin",
+		"machine-tags",
+		"metadata",
+		"structured-data",
+		"flickr",
+		"semantic"
+	],
+	"author": "Steerpike",
+	"license": "MIT",
+	"devDependencies": {
+		"@types/node": "^16.11.6",
+		"@typescript-eslint/eslint-plugin": "5.29.0",
+		"@typescript-eslint/parser": "5.29.0",
+		"builtin-modules": "3.3.0",
+		"esbuild": "0.17.3",
+		"obsidian": "latest",
+		"tslib": "2.4.0",
+		"typescript": "4.7.4"
+	}
+}
